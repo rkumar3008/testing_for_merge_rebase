@@ -47,3 +47,4 @@ resource "azurerm_resource_group" "rk-rg1" {
 }
 
 ###123
+########12345
