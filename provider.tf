@@ -50,4 +50,3 @@ resource "azurerm_resource_group" "rk-rg1" {
 ########12345
 
 
-$$$$$$$
