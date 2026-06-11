@@ -45,3 +45,5 @@ resource "azurerm_resource_group" "rk-rg1" {
      account_tier = "Standard"
      account_replication_type = "LRS"
 }
+
+###123
